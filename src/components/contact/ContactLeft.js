@@ -13,9 +13,9 @@ const ContactLeft = () => {
         alt="contactImg"
       />
       <div className="flex flex-col gap-4">
-        <h3 className="text-3xl font-bold text-white">Dev Maaz</h3>
+        <h3 className="text-3xl font-bold text-white">M Zeeshan Khan</h3>
         <p className="text-lg font-normal text-gray-400">
-          MERN Stack Developer
+          🔹Software Enginner | Full-Stack WordPress Developer
         </p>
         <p className="text-base text-gray-400 tracking-wide">
           Feel free to get in touch with me for any inquiries, collaborations,
@@ -24,23 +24,22 @@ const ContactLeft = () => {
         </p>
 
         <p className="text-base text-gray-400 flex items-center gap-2">
-          Phone: <span className="text-lightText">+92 - 3421179168</span>
+          Phone: <span className="text-lightText">+92 - 3345454434</span>
         </p>
         <p className="text-base text-gray-400 flex items-center gap-2">
-          Email: <span className="text-lightText">maazkhan29456@gmail.com</span>
+          Email:{" "}
+          <span className="text-lightText"></span>
         </p>
       </div>
       <div className="flex flex-col gap-4">
         <h2 className="text-base uppercase font-titleFont mb-4">Find me in</h2>
         <div className="flex gap-4">
-          <a href="https://github.com/DevMaaz29456" className="bannerIcon">
-            <FaGithub />
-          </a>
-          <a href="mailto:maazkhan29456@gmail.com" className="bannerIcon">
+        
+          <a href="Zeeshanafridi8413@gmail.com" className="bannerIcon">
             <SiGmail />
           </a>
           <a
-            href="https://www.linkedin.com/in/muhammad-maaz-17a431288/"
+            href="https://www.linkedin.com/in/zeeshan-wordpress-developer/"
             className="bannerIcon"
           >
             <FaLinkedinIn />

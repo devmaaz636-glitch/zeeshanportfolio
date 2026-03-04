@@ -4,12 +4,14 @@ import Media from "./Media";
 
 const LeftBanner = () => {
   const [text] = useTypewriter({
-    words: [
-      "Computer Science Enthusiast.",
-      "Professional Coder.",
-      "Mern Stack Developer.",
-      "Technical Problem Solver.",
-    ],
+   words: [
+  "Full-Stack WordPress Developer",
+  "Custom Theme & Plugin Specialist",
+  "PHP • JavaScript • MySQL Expert",
+  "Performance & Security Focused",
+  "Scalable & SEO-Optimized Solutions"
+],
+
     loop: true,
     typeSpeed: 20,
     deleteSpeed: 10,
@@ -20,7 +22,7 @@ const LeftBanner = () => {
       <div className="flex flex-col gap-5">
         <h4 className=" text-lg font-normal">SHOWCASING MY JOURNEY IN CODE</h4>
         <h1 className="text-6xl font-bold text-white">
-          Hi, I'm <span className="text-designColor capitalize">Maaz</span>
+          I, am <span className="text-designColor capitalize">M Zeeshan Khan</span>
         </h1>
         <h2 className="text-4xl font-bold text-white">
           a <span>{text}</span>
@@ -31,10 +33,7 @@ const LeftBanner = () => {
           />
         </h2>
         <p className="text-base font-bodyFont leading-6 tracking-wide">
-          As a passionate developer, I craft engaging digital experiences with
-          clean, efficient code. My focus is on delivering innovative solutions
-          that bring ideas to life, ensuring every interaction feels seamless
-          and impactful.
+          I’m Zeeshan, a Full Stack WordPress Developer with a Bachelor of Computer Science (BSCS) from Pir Mehr Ali Shah Arid Agriculture University, Rawalpindi. I specialize in designing and developing responsive, scalable, and visually engaging websites using WordPress, WooCommerce, PHP, JavaScript, and modern web technologies. My coursework included Process Design and Project Management, which supports my structured approach to building high-quality digital solutions.
         </p>
       </div>
       {/* Media */}

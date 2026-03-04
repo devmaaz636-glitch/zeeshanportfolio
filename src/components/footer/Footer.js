@@ -14,18 +14,16 @@ const Footer = () => {
             className="w-16 h-19 rounded-full object-cover"
           />
           <h1 className="text-lg font-bold text-white">
-            <span className="text-designColor ">Dev</span> Maaz
+            <span className="text-designColor ">M Zeeshan</span> Khan
           </h1>
         </div>
         <div className="flex gap-4">
-          <a href="https://github.com/DevMaaz29456" className="bannerIcon">
-            <FaGithub />
-          </a>
-          <a href="mailto:maazkhan29456@gmail.com" className="bannerIcon">
+         
+          <a href="https://www.linkedin.com/in/zeeshan-wordpress-developer/" className="bannerIcon">
             <SiGmail />
           </a>
           <a
-            href="https://www.linkedin.com/in/muhammad-maaz-17a431288/"
+            href="https://www.linkedin.com/in/zeeshan-wordpress-developer/"
             className="bannerIcon"
           >
             <FaLinkedinIn />

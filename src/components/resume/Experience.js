@@ -9,62 +9,46 @@ const Experience = () => {
       animate={{ opacity: 1, transition: { duration: 0.5 } }}
       className="py-12 font-titleFont flex flex-col gap-10 md:flex-row md:gap-20"
     >
-      {/* Job Experience Section */}
+      {/* Work Experience */}
       <div className="w-full md:w-1/2">
         <div className="flex flex-col gap-4">
-          <p className="text-sm text-designColor tracking-[4px]">
-            2021 - Present
-          </p>
-          <h2 className="text-3xl md:text-4xl font-bold">Job Experience</h2>
+          <p className="text-sm text-designColor tracking-[4px]">Feb 2022 - Present</p>
+          <h2 className="text-3xl md:text-4xl font-bold">Work Experience</h2>
         </div>
         <div className="mt-6 md:mt-14 w-full border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
           <ResumeCard
-            title="Junior Software Developer"
-            subTitle="Bircube - (2023 )"
-            result="Mardan KPK"
-            des="Worked on software and web solutions with a focus on quality and innovation."
+            title="Senior WordPress Developer"
+            subTitle="Bright Ideas Communications - Oct 2023 - Present"
+            result="Dubai"
+            des="Led WordPress projects for international clients including aesthetic clinics. Developed custom themes, landing pages, and optimized websites for performance. Collaborated with marketing teams to improve conversions. Recognized as Employee of the Month – Dec 2025."
           />
           <ResumeCard
-            title="Web Developer & Partner"
-            subTitle="Gojins - (Dec 2023 - 2024)"
-            result="STP Mardan"
-            des="Specialized in software and digital solutions for modern businesses."
-          />
-          <ResumeCard
-            title="Remote Front-end Developer"
-            subTitle="Devsinc - (2024 - Present)"
-            result="Lahore"
-            des="Contributed to software and web solutions for global business needs."
+            title="WordPress Developer"
+            subTitle="Tech Solutions Pro - Feb 2022 - Oct 2023"
+            result="Remote"
+            des="Designed and developed responsive WordPress websites for business and service clients. Customized themes and plugins, ensured website speed optimization, security, and cross-browser compatibility."
           />
         </div>
       </div>
 
-      {/* Trainer Experience Section */}
+      {/* Freelance / Additional Experience */}
       <div className="w-full md:w-1/2">
         <div className="flex flex-col gap-4">
-          <p className="text-sm text-designColor tracking-[4px]">
-            2022 - present
-          </p>
-          <h2 className="text-3xl md:text-4xl font-bold">Trainer Experience</h2>
+          <p className="text-sm text-designColor tracking-[4px]">2022 - Present</p>
+          <h2 className="text-3xl md:text-4xl font-bold">Freelance Experience</h2>
         </div>
         <div className="mt-6 md:mt-14 w-full border-l-[6px] border-l-black border-opacity-30 flex flex-col gap-10">
           <ResumeCard
-            title="Web Developer and Partner"
-            subTitle="Gojins (16 Dec 2023 - Sep 2024)"
-            result="Full Time"
-            des="Built responsive web apps using React.js, ensuring functionality and usability."
+            title="Freelance WordPress & Shopify Developer"
+            subTitle="Self-Employed"
+            result="Remote"
+            des="Built high-performance WordPress and Shopify websites for global clients. Specialized in eCommerce stores, custom themes, plugin integrations, and conversion-focused solutions."
           />
           <ResumeCard
-            title="Freelancer (Web Developer)"
-            subTitle="Self-Employed (Ongoing)"
-            result="Mardan"
-            des="Delivered scalable frontend solutions using React.js and Tailwind CSS."
-          />
-          <ResumeCard
-            title="BS Computer Science Student"
-            subTitle="UET Mardan (2019 - Present)"
-            result="Mardan"
-            des="Focused on web development, AI, and software engineering with hands-on projects."
+            title="Custom Web Development Projects"
+            subTitle="Various Clients"
+            result="Remote"
+            des="Delivered end-to-end projects including WooCommerce stores, Shopify shops, and Webflow websites. Focused on usability, SEO, and responsive design."
           />
         </div>
       </div>

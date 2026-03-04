@@ -1,45 +1,73 @@
 import React from "react";
-import { FaLinkedinIn, FaReact, FaDatabase, FaGithub } from "react-icons/fa";
-import { SiTailwindcss, SiGmail } from "react-icons/si";
-import { IoLogoNodejs } from "react-icons/io5";
+import { FaLinkedinIn, FaWordpress } from "react-icons/fa";
+import { SiGmail, SiShopify, SiWoocommerce, SiWebflow } from "react-icons/si";
 
 const Media = () => {
   return (
-    <div className="flex flex-col xl:flex-row gap-6 lgl:gap-0 justify-between">
+    <div className="flex flex-col xl:flex-row gap-8 justify-between">
+      
+      {/* ========= SOCIAL LINKS ========= */}
       <div>
         <h2 className="text-base uppercase font-titleFont mb-4">Find me in</h2>
-        <div className="flex gap-4">
-          <a href="https://github.com/DevMaaz29456" className="bannerIcon">
-            <FaGithub />
-          </a>
-          <a href="mailto:maazkhan29456@gmail.com" className="bannerIcon">
+        <div className="flex gap-5 text-2xl">
+          
+          <a
+            href="Zeeshanafridi8413@gmail.com"
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="Gmail"
+          >
             <SiGmail />
           </a>
+
           <a
-            href="https://www.linkedin.com/in/muhammad-maaz-17a431288/"
-            className="bannerIcon"
+            href="https://www.linkedin.com/in/zeeshan-wordpress-developer/"
+            target="_blank"
+            rel="noopener noreferrer"
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="LinkedIn"
           >
             <FaLinkedinIn />
           </a>
+
         </div>
       </div>
+
+      {/* ========= SKILLS ========= */}
       <div>
         <h2 className="text-base uppercase font-titleFont mb-4">
           BEST SKILL ON
         </h2>
-        <div className="flex gap-4">
-          <span className="bannerIcon">
-            <FaReact />
+
+        <div className="flex gap-5 text-3xl">
+          
+          <span
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="WordPress"
+          >
+            <FaWordpress />
           </span>
-          <span className="bannerIcon">
-            <IoLogoNodejs />
+
+          <span
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="WooCommerce"
+          >
+            <SiWoocommerce />
           </span>
-          <span className="bannerIcon">
-            <SiTailwindcss />
+
+          <span
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="Shopify"
+          >
+            <SiShopify />
           </span>
-          <span className="bannerIcon">
-            <FaDatabase />
+
+          <span
+            className="w-14 h-14 bg-[#1e1e1e] text-gray-200 flex items-center justify-center rounded-lg shadow-lg hover:bg-designColor hover:text-white transition-all duration-300"
+            title="Webflow"
+          >
+            <SiWebflow />
           </span>
+
         </div>
       </div>
     </div>
